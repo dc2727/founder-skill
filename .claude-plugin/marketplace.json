@@ -13,6 +13,13 @@
       "source": "./",
       "category": "productivity",
       "homepage": "https://github.com/Jakeschincariol/founder-skill"
+    },
+    {
+      "name": "reel",
+      "description": "German add-on: turns a product repo into reels, TikToks and shorts. Pain points, ideas, keywords, scripts and videos, each step reviewed by agents and approved in a local UI. Start with /reel.",
+      "source": "./reel",
+      "category": "productivity",
+      "homepage": "https://github.com/dc2727/founder-skill/tree/main/reel"
     }
   ]
 }

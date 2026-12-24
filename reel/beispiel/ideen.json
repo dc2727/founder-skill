@@ -1,0 +1,92 @@
+{
+ "ideen": [
+  {
+   "id": "I1",
+   "painpoint": "P2",
+   "format": "konzept-gegenstand",
+   "ziel": "reichweite",
+   "titel": "Der Schuhkarton",
+   "hook": "In diesem Karton liegen elf Tage.",
+   "erstes_bild": "Ein Schuhkarton wird ausgekippt, Kassenbons rutschen über den ganzen Tisch.",
+   "kern": "Der Karton steht für jedes Haushaltsbuch, das am elften Tag aufhört. Schuld ist nicht die Disziplin, sondern das Nachtragen.",
+   "ablauf": [
+    "Karton kippt, Bons rutschen",
+    "Tabelle am Laptop, letzte Zeile: der elfte",
+    "Ein Bon wird abgetippt, die Uhr daneben läuft",
+    "Vor dem Laden: ein Satz ins Handy, der Bon fliegt in den Müll",
+    "Der Karton ist leer, die Schuhe stehen wieder drin"
+   ],
+   "aufloesung": "Der Karton war nie das Problem. Es war der Weg vom Laden an den Schreibtisch.",
+   "sendegrund": "Wer mit jemandem zusammenwohnt, der Bons sammelt, schickt es genau dieser Person.",
+   "reihe": "Folge 2: der Kühlschrankzettel mit durchgestrichenen Namen. Folge 3: das Notizbuch, von dem nur die erste Seite voll ist.",
+   "warum": "Ein sichtbarer Gegenstand mit offener Frage, die Lösung kommt erst nach der Hälfte.",
+   "werte": {
+    "stopp": 5,
+    "bleiben": 4,
+    "teilen": 4,
+    "produkt": 4,
+    "machbar": 5
+   }
+  },
+  {
+   "id": "I2",
+   "painpoint": "P1",
+   "format": "konzept-schmerz-loesung",
+   "ziel": "vertrauen",
+   "titel": "Karte abgelehnt",
+   "hook": "Karte abgelehnt. Für Nudeln und Zahnpasta.",
+   "erstes_bild": "Kartenterminal in Großaufnahme, rotes Licht, dahinter die Schlange.",
+   "kern": "Kein großer Kauf war schuld, sondern dreißig kleine, die niemand mehr weiß.",
+   "ablauf": [
+    "Terminal piept, Blick in die Schlange",
+    "Rückblende: Kaffee, Brötchen, Parkschein, jeder Betrag klein im Bild",
+    "Die Summe wächst als Stapel neben ihm",
+    "Neuer Monat, ein Satz beim Rausgehen",
+    "Gleiche Kasse, grünes Licht"
+   ],
+   "aufloesung": "Was man beim Rausgehen sagt, kann man am 20. nicht vergessen haben.",
+   "sendegrund": "Freunde, die denselben Moment kennen, erkennen sich gegenseitig darin.",
+   "reihe": "Folge 2: der Kinoabend zu viert, die eigene Karte zuletzt. Folge 3: das Pfandglas als letzte Rettung, am 28.",
+   "warum": "Beginnt mitten in einer Szene, die viele kennen und keiner erzählt.",
+   "werte": {
+    "stopp": 5,
+    "bleiben": 4,
+    "teilen": 3,
+    "produkt": 4,
+    "machbar": 4
+   }
+  },
+  {
+   "id": "I3",
+   "painpoint": "P2",
+   "format": "konzept-beweis",
+   "ziel": "handlung",
+   "titel": "Formular gegen Satz",
+   "hook": "Zwölf Felder. Für einen Kaffee.",
+   "erstes_bild": "Handy mit langem Formular, daneben ein Becher, der kalt wird.",
+   "kern": "Derselbe Kaffee wird zweimal eingetragen, links mit Formular, rechts mit einem Satz.",
+   "ablauf": [
+    "Beide starten gleichzeitig",
+    "Rechts ist fertig, trinkt",
+    "Links sucht noch die Kategorie",
+    "Der Kaffee links ist kalt"
+   ],
+   "aufloesung": "Rechts war fertig, bevor links die Kategorie gefunden hat.",
+   "sendegrund": "Leute, die gerade eine App suchen, schicken es als Tipp.",
+   "reihe": "Folge 2: Tankstelle, der Fahrer hinter ihm hupt. Folge 3: Wochenmarkt mit vier Ständen.",
+   "warum": "Zeigt das Produkt ohne eine einzige Behauptung.",
+   "werte": {
+    "stopp": 4,
+    "bleiben": 4,
+    "teilen": 2,
+    "produkt": 5,
+    "machbar": 5
+   }
+  }
+ ],
+ "empfehlung": [
+  "I1",
+  "I3"
+ ],
+ "begruendung": "I1 holt Leute, die das Problem kennen und nichts suchen. I3 zeigt das Produkt denen, die gerade vergleichen."
+}

@@ -1,0 +1,15 @@
+{
+  "name": "reel",
+  "description": "Aus einer Produkt-Repo werden Reels, TikToks und Shorts: Painpoints der Zielgruppe, Ideen, Keywords, Skripte und Videos, jeder Schritt mit Prüfern und lokaler Oberfläche. Start mit /reel.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "reels",
+    "tiktok",
+    "shorts",
+    "marketing",
+    "painpoints",
+    "skripte",
+    "deutsch"
+  ]
+}
