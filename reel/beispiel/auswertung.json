@@ -1,0 +1,59 @@
+{
+ "reels": [
+  {
+   "id": "R1",
+   "titel": "Der Schuhkarton",
+   "plattform": "instagram",
+   "datum": "2027-01-05",
+   "alter_tage": 9,
+   "hook_art": "gegenstand",
+   "format": "konzept-gegenstand",
+   "painpoint": "P2",
+   "laenge_s": 30,
+   "aufrufe": 4200,
+   "wiedergabe_s": 17.3,
+   "halten_3s": 61,
+   "geteilt": 38,
+   "gespeichert": 51,
+   "likes": 210,
+   "kommentare": 24,
+   "folgen": 12,
+   "klicks": 19
+  },
+  {
+   "id": "R2",
+   "titel": "Formular gegen Satz",
+   "plattform": "instagram",
+   "datum": "2027-01-08",
+   "alter_tage": 6,
+   "hook_art": "verlust",
+   "format": "konzept-beweis",
+   "painpoint": "P2",
+   "laenge_s": 22,
+   "aufrufe": 1900,
+   "wiedergabe_s": 12.1,
+   "halten_3s": 48,
+   "geteilt": 4,
+   "gespeichert": 22,
+   "likes": 61,
+   "kommentare": 15,
+   "folgen": 3,
+   "klicks": 14
+  }
+ ],
+ "urteil": "Zwei Reels sind zu wenig für ein Urteil. Auffällig ist, wie oft der Schuhkarton weitergeschickt wurde.",
+ "befunde": [
+  {
+   "text": "Der Schuhkarton wurde 9-mal je 1.000 Aufrufe geteilt, der Vergleich 2-mal. Bei zwei Reels kann das Zufall sein.",
+   "staerke": "offen"
+  },
+  {
+   "text": "Ob der Gegenstand als Einstieg besser zieht, ist offen. Dafür braucht es je Art acht Reels.",
+   "staerke": "offen"
+  }
+ ],
+ "naechste_runde": [
+  "Drei weitere Reels mit einem Gegenstand als Einstieg zu Painpoint P1.",
+  "Den Vergleich mit einem Einstieg mitten im Moment neu drehen."
+ ]
+}

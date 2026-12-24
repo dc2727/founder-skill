@@ -1,0 +1,66 @@
+{
+ "produkt": "Kassenheft (erfundenes Beispiel)",
+ "einzeiler": "Ein Haushaltsbuch, das du beim Rausgehen aus dem Laden vollsprichst, ohne dein Konto zu verbinden.",
+ "mechanismus": "Du sagst „zwölf Euro Drogerie“, die App legt Betrag, Kategorie und Datum an. Am Sonntag zeigt sie, was von der Woche übrig ist.",
+ "angebot": "Kostenlos bis 60 Einträge im Monat, danach 2,99 Euro im Monat.",
+ "aufruf": {
+  "ziel": "App laden",
+  "text": "Kassenheft, Link im Profil.",
+  "link": "https://example.com/kassenheft"
+ },
+ "ton": "Ruhig, konkret, ohne Belehrung. Wir reden über Kassenbons, nicht über finanzielle Freiheit.",
+ "segmente": [
+  {
+   "id": "S1",
+   "name": "Paare mit gemeinsamer Haushaltskasse",
+   "situation": "Beide kaufen ein, am Monatsende weiß keiner, wer was bezahlt hat.",
+   "heute": "Zettel am Kühlschrank oder eine Tabelle, die nur einer pflegt."
+  },
+  {
+   "id": "S2",
+   "name": "Berufseinsteiger mit der ersten eigenen Miete",
+   "situation": "Am 20. ist das Konto leer und niemand hat etwas Großes gekauft.",
+   "heute": "Kontostand-App öffnen und wieder schließen."
+  }
+ ],
+ "belege": [
+  {
+   "id": "B1",
+   "aussage": "Ein Eintrag entsteht aus einem gesprochenen Satz.",
+   "quelle": "README.md:10",
+   "wortlaut": "Kassenheft legt daraus einen Eintrag mit Betrag, Kategorie und Datum an."
+  },
+  {
+   "id": "B2",
+   "aussage": "Es gibt keine Kontoanbindung.",
+   "quelle": "docs/datenschutz.md:3",
+   "wortlaut": "Kassenheft fragt nie nach deinem Bankzugang."
+  },
+  {
+   "id": "B3",
+   "aussage": "Bis 60 Einträge im Monat kostenlos.",
+   "quelle": "src/preise.ts:2",
+   "wortlaut": "gratisEintraegeProMonat: 60"
+  },
+  {
+   "id": "B4",
+   "aussage": "Feste Kosten muss man selbst eintragen.",
+   "quelle": "README.md:13",
+   "wortlaut": "Miete und andere feste Kosten trägst du einmal selbst ein.",
+   "art": "grenze"
+  }
+ ],
+ "zeigbar": [
+  "Handy am Ohr vor dem Supermarkt, der Eintrag erscheint",
+  "Kassenbon neben dem Eintrag",
+  "Sonntagsbild: was übrig ist"
+ ],
+ "tabu": [
+  "Wie viel man damit spart. Dazu gibt es keine Zahlen.",
+  "Vergleiche mit einer namentlich genannten App."
+ ],
+ "luecken": [
+  "Wie viele Leute die App heute nutzen."
+ ],
+ "kennzeichen": "Das Handy am Mund vor der Ladentür, der Eintrag erscheint, während die Tür zufällt."
+}

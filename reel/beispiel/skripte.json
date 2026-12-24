@@ -1,0 +1,190 @@
+{
+ "skripte": [
+  {
+   "id": "R1",
+   "idee": "I1",
+   "titel": "Der Schuhkarton",
+   "keyword": "haushaltsbuch führen",
+   "dauer_s": 30,
+   "hooks": [
+    {
+     "id": "A",
+     "gesprochen": "In diesem Karton liegen elf Tage.",
+     "bildtext": "11 Tage. Mehr nicht.",
+     "bild": "Der Karton wird ausgekippt, Bons rutschen auf die Kamera zu.",
+     "art": "gegenstand"
+    },
+    {
+     "id": "B",
+     "gesprochen": "Rate, wann diese Tabelle aufhört.",
+     "bildtext": "Wann hört sie auf?",
+     "bild": "Finger scrollt durch eine Tabelle, die plötzlich leer ist.",
+     "art": "offen"
+    }
+   ],
+   "saetze": [
+    {
+     "id": 1,
+     "funktion": "Hook",
+     "text": "In diesem Karton liegen elf Tage.",
+     "bild": "Der Karton wird ausgekippt, Bons rutschen auf die Kamera zu."
+    },
+    {
+     "id": 2,
+     "funktion": "Szene",
+     "text": "So lange klappt es, wenn man ein Haushaltsbuch führen will.",
+     "bild": "Laptop, Tabelle, die letzte Zeile ist der elfte."
+    },
+    {
+     "id": 3,
+     "funktion": "Zuspitzung",
+     "text": "Dann ist Sonntag, und du tippst vierzig Bons ab.",
+     "bild": "Ein Bon wird abgetippt, die Wanduhr springt eine Stunde."
+    },
+    {
+     "id": 4,
+     "funktion": "Wendung",
+     "text": "Dir fehlt also gar keine Disziplin.",
+     "bild": "Er schiebt den Laptop weg."
+    },
+    {
+     "id": 5,
+     "funktion": "Lösung",
+     "text": "Sag den Betrag, wenn du aus dem Laden gehst.",
+     "bild": "Handy am Mund, hinter ihm fällt die Ladentür zu."
+    },
+    {
+     "id": 6,
+     "funktion": "Beweis",
+     "text": "Zwölf Euro, Drogerie. Fertig, steht drin.",
+     "bild": "Der Eintrag erscheint auf dem Handy, groß im Bild."
+    },
+    {
+     "id": 7,
+     "funktion": "Mechanismus",
+     "text": "Da weißt du ihn noch, am Sonntag nicht mehr.",
+     "bild": "Geteiltes Bild: Ladentür mit Bon, Schreibtisch mit Bons."
+    },
+    {
+     "id": 8,
+     "funktion": "Grenze",
+     "text": "Die Miete musst du trotzdem einmal selbst eintragen.",
+     "bild": "Ein Feld „Miete“, er tippt, seufzt, fertig."
+    },
+    {
+     "id": 9,
+     "funktion": "Schluss",
+     "text": "Im Karton sind jetzt wieder Schuhe.",
+     "bild": "Derselbe Karton, zwei Schuhe darin."
+    },
+    {
+     "id": 10,
+     "funktion": "Aufruf",
+     "text": "Kassenheft, den Link findest du im Profil.",
+     "bild": "Karton klappt zu, auf dem Deckel steht Kassenheft."
+    }
+   ],
+   "bildtexte": [
+    "11 Tage. Mehr nicht.",
+    "40 Bons, 1 Sonntag",
+    "12 € Drogerie",
+    "Kassenheft, Link im Profil"
+   ],
+   "aufruf": "Kassenheft, Link im Profil.",
+   "beitragstext": "Haushaltsbuch führen und nach elf Tagen aufgeben: Das liegt am Nachtragen, nicht an dir.\nKassenheft nimmt den Betrag als gesprochenen Satz. Ohne Kontoanbindung.\nAn welchem Tag hast du aufgehört?\n#haushaltsbuch #kassenbon",
+   "ziel": "reichweite",
+   "produkt_ab_satz": 5,
+   "kennzeichnung": {
+    "ki": true,
+    "werbung": false,
+    "grund": "Die Stimme klingt echt und kommt aus dem Rechner. Das Konto trägt den Firmennamen, darum kein Zusatz „Werbung“."
+   }
+  },
+  {
+   "id": "R2",
+   "idee": "I3",
+   "titel": "Formular gegen Satz",
+   "keyword": "haushaltsbuch app",
+   "dauer_s": 22,
+   "hooks": [
+    {
+     "id": "A",
+     "gesprochen": "Zwölf Felder. Für einen Kaffee.",
+     "bildtext": "12 Felder für 1 Kaffee",
+     "bild": "Langes Formular auf dem Handy, daneben dampft der Becher.",
+     "art": "verlust"
+    },
+    {
+     "id": "B",
+     "gesprochen": "Links ist gleich der Kaffee kalt.",
+     "bildtext": "Wer ist schneller?",
+     "bild": "Zwei Hände, zwei Handys, zwei Becher, Start gleichzeitig.",
+     "art": "vorfuehrung"
+    }
+   ],
+   "saetze": [
+    {
+     "id": 1,
+     "funktion": "Hook",
+     "text": "Zwölf Felder. Für einen Kaffee.",
+     "bild": "Langes Formular auf dem Handy, daneben dampft der Becher."
+    },
+    {
+     "id": 2,
+     "funktion": "Versuch",
+     "text": "Links eine normale Haushaltsbuch App, rechts ein Satz.",
+     "bild": "Geteiltes Bild, beide Hände starten."
+    },
+    {
+     "id": 3,
+     "funktion": "Beweis",
+     "text": "Drei Euro achtzig, Kaffee.",
+     "bild": "Rechts erscheint der Eintrag, die Hand greift zum Becher."
+    },
+    {
+     "id": 4,
+     "funktion": "Zuspitzung",
+     "text": "Links sucht noch, ob Kaffee Freizeit ist oder Lebensmittel.",
+     "bild": "Links scrollt eine Liste mit Kategorien."
+    },
+    {
+     "id": 5,
+     "funktion": "Wendung",
+     "text": "Morgen trägt links gar nichts mehr ein.",
+     "bild": "Das linke Handy liegt mit dem Display nach unten."
+    },
+    {
+     "id": 6,
+     "funktion": "Mechanismus",
+     "text": "Man bleibt bei dem dran, was kürzer dauert als das Bezahlen.",
+     "bild": "Rechts: zweiter Eintrag, dritter, vierter, im Takt."
+    },
+    {
+     "id": 7,
+     "funktion": "Aufruf",
+     "text": "Kassenheft, bis sechzig Einträge im Monat kostenlos. Link im Profil.",
+     "bild": "Der rechte Becher ist leer, der linke hat eine Haut."
+    }
+   ],
+   "bildtexte": [
+    "12 Felder für 1 Kaffee",
+    "3,80 € Kaffee",
+    "60 Einträge im Monat kostenlos"
+   ],
+   "aufruf": "Kassenheft laden, Link im Profil.",
+   "beitragstext": "Haushaltsbuch App ohne Formular und ohne Kontoanbindung: ein Satz, fertig.\nBis 60 Einträge im Monat kostenlos, danach 2,99 Euro im Monat.\n#haushaltsbuchapp",
+   "ziel": "handlung",
+   "produkt_ab_satz": 2,
+   "kennzeichnung": {
+    "ki": true,
+    "werbung": false,
+    "grund": "Die Stimme klingt echt und kommt aus dem Rechner. Das Konto trägt den Firmennamen."
+   }
+  }
+ ],
+ "empfehlung": [
+  "R1",
+  "R2"
+ ],
+ "begruendung": "Beide Skripte halten sich an belegte Funktionen und lösen den Einstieg mit demselben Gegenstand ein."
+}

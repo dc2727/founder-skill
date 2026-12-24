@@ -182,6 +182,10 @@ tests/                       the tests for every tool
 
 Your own files live in `founder/` in your project. The skills read each other's.
 
+## Add-on: reel (German)
+
+This fork adds a second plugin in [`reel/`](reel/README.md). It reads a product repo, uses what the eleven skills wrote to `founder/`, and turns it into short-form videos: pain points, ideas, keywords, scripts, videos. One command, `/reel`, with a local UI for approvals. It does not change the eleven skills.
+
 ## Credit
 
 Made by Jake Schincariol, [opusjake.ai](https://opusjake.ai). Siblings:

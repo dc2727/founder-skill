@@ -1,0 +1,18 @@
+/* Kampagne (Paket reel): nur Ergänzungen, alle Farben und Maße kommen aus der Pipeline. */
+.reel-karten { display: grid; gap: 16px; }
+.reel-breit { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+.reel-paar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 8px 28px; }
+.reel-punkte { margin-left: auto; font-weight: 400; font-size: 13px; white-space: nowrap; }
+.reel-zeile { padding: 14px 0; border-bottom: 1px solid var(--linie); }
+.reel-zeile > p { margin-bottom: 4px; }
+.reel-hook { font-size: 18px; font-weight: 650; }
+.variant-card blockquote { margin: 0 0 10px; }
+.variant-card .script-lines li { margin-bottom: 0; padding-left: 0; }
+.variant-card .script-lines { padding-left: 0; }
+.variant-card h4 { margin-top: 22px; }
+.reel-scroll { overflow-x: auto; }
+.reel-scroll table { width: 100%; border-collapse: collapse; background: var(--blatt); border-radius: var(--radius); }
+.reel-scroll th, .reel-scroll td { padding: 10px 12px; text-align: right; border-bottom: 1px solid var(--linie); }
+.reel-scroll th:first-child { text-align: left; font-weight: 650; }
+.reel-scroll thead th { font-size: 13px; color: var(--leise); font-weight: 400; }
+.recommendation > .small { margin: 10px 0 0; }

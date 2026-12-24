@@ -1,0 +1,34 @@
+{
+ "painpoints": [
+  {"id": "P1", "titel": "Das Geld ist weg und keiner weiß, wohin", "segment": "S2", "bewusstsein": "problem", "beleg": "B1",
+   "situation": "Der 20. des Monats, die Karte wird an der Kasse abgelehnt, im Korb liegen Nudeln und Zahnpasta.",
+   "schmerz": "Es gab keinen großen Kauf. Es waren dreißig kleine, an die man sich nicht erinnert.",
+   "folge": "Man öffnet die Bank-App, sieht nur Namen von Zahlungsdiensten und macht sie wieder zu.",
+   "heute": "Kontostand ansehen und hoffen.",
+   "loesung": "Den Betrag beim Rausgehen einsprechen, bevor man ihn vergisst.",
+   "zitate": [
+    {"text": "Ich verdiene nicht schlecht und am 20. ist trotzdem nichts mehr da.", "quelle": "Beispielquelle 1 (erfunden)"},
+    {"text": "Es sind nie die großen Sachen, es ist der Kleinkram.", "quelle": "Beispielquelle 2 (erfunden)"}],
+   "werte": {"haeufigkeit": 5, "schmerz": 4, "zahlung": 3, "zeigbar": 5}},
+  {"id": "P2", "titel": "Haushaltsbuch nach elf Tagen aufgegeben", "segment": "S2", "bewusstsein": "loesung", "beleg": "B1",
+   "situation": "Sonntagabend, ein Schuhkarton voller Kassenbons und eine Tabelle, die am elften aufhört.",
+   "schmerz": "Das Nachtragen dauert länger als das Einkaufen.",
+   "folge": "Nach der ersten Lücke stimmt nichts mehr, also hört man ganz auf.",
+   "heute": "Tabelle oder App mit zwölf Pflichtfeldern.",
+   "loesung": "Ein Satz statt eines Formulars. Eine Lücke macht den Rest nicht kaputt.",
+   "zitate": [
+    {"text": "Ich fange jeden Januar an und höre jeden Januar auf.", "quelle": "Beispielquelle 3 (erfunden)"},
+    {"text": "Das Eintragen nervt mehr als das Sparen.", "quelle": "Beispielquelle 4 (erfunden)"}],
+   "werte": {"haeufigkeit": 4, "schmerz": 4, "zahlung": 4, "zeigbar": 5}},
+  {"id": "P3", "titel": "Die App will ans Konto", "segment": "S1", "bewusstsein": "loesung", "beleg": "B2",
+   "situation": "Neue App geladen, zweiter Bildschirm: „Melde dich bei deiner Bank an.“",
+   "schmerz": "Man will Ausgaben sehen, nicht seine Kontodaten abgeben.",
+   "folge": "App gelöscht, wieder keine Übersicht.",
+   "heute": "Papier.",
+   "loesung": "Funktioniert ohne Kontoanbindung.",
+   "zitate": [{"text": "Ich such eine App ohne Kontoanbindung, gibt es das noch?", "quelle": "Beispielquelle 5 (erfunden)"}],
+   "werte": {"haeufigkeit": 3, "schmerz": 3, "zahlung": 4, "zeigbar": 3}}
+ ],
+ "empfehlung": ["P2", "P1"],
+ "begruendung": "Beide lassen sich mit einem einzigen Gegenstand zeigen und haben mehrere Quellen. P3 ist als Suchbegriff stark, aber erst mit einer Quelle belegt."
+}
