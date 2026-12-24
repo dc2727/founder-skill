@@ -102,6 +102,11 @@ class Kampagne(unittest.TestCase):
         self.assertEqual(self.k.zu_repo(str(repo / "apps/a/src")), [a])
         self.assertEqual(self.k.zu_repo(str(repo / "apps/b")), [])
 
+    def test_umgezogene_repo_macht_belege_nicht_falsch(self):
+        inhalt = beispiel("produkt")
+        self.assertEqual(self.k.anreichern("produkt", inhalt, "/gibt/es/nicht")["belege"], inhalt["belege"])
+        self.assertEqual(self.k.anreichern("produkt", inhalt, str(PAKET / "beispiel" / "repo"))["belege"][0]["stand"], "belegt")
+
     def test_remote_ohne_zugangsdaten(self):
         repo = Path(self.temp.name, "r")
         subprocess.run(["git", "init", "-q", str(repo)], check=True)

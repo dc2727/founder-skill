@@ -207,7 +207,7 @@ PRUEFUNG = {"produkt": _produkt, "painpoints": _painpoints, "ideen": _ideen, "ke
 def anreichern(schritt, inhalt, repo=None):
     """Ergänzt berechnete Werte für die Anzeige. Gespeichert werden sie nie, damit sie immer stimmen."""
     inhalt = dict(inhalt)
-    if schritt == "produkt" and repo:
+    if schritt == "produkt" and repo and Path(repo).is_dir():  # sonst ist die Repo umgezogen und nichts geprüft
         inhalt["belege"] = belege.pruefen(inhalt, repo)
     elif schritt == "painpoints":
         inhalt["painpoints"] = sorted((dict(p, punkte=messung.painpoint_punkte(p), belegt=messung.belegt(p))
