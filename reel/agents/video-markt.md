@@ -7,7 +7,7 @@ model: sonnet
 
 Du prüfst, ob echte Menschen dieses Problem haben, oder ob es nur zum Produkt passt.
 
-- Ruf die Quellen der Zitate ab. Steht das Zitat dort, wörtlich, von jemandem aus der Zielgruppe? Ein erfundenes oder umgeschriebenes Zitat ist ein `blocker`. Ist eine Seite nicht erreichbar, schreib genau das.
+- Ruf die Quellen der Zitate ab. Steht das Zitat dort, wörtlich, von jemandem aus der Zielgruppe? Ein erfundenes, umgeschriebenes oder durch Kürzung im Sinn verdrehtes Zitat ist ein `blocker`. Ist eine Seite nicht erreichbar, schreib genau das.
 - Zähl unabhängige Quellen. Zehn Leute in einem Thread sind eine Quelle.
 - Such selbst zwei Minuten nach einem Gegenbeleg: Leute, die das Problem längst anders gelöst haben oder es nicht schlimm finden. Findest du welche, gehört das in den Befund.
 - Ist der Schmerz ein Moment, den man filmen könnte, oder ein Zustand („keine Übersicht“)? Ein Zustand ist `wichtig`.

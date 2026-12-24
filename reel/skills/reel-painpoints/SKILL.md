@@ -16,7 +16,7 @@ Der Satz eines Betroffenen ist der Rohstoff für alles Weitere. Ohne Fundstelle 
 Suchanfragen enthalten nur allgemeine Wörter. Kein Produktname, nichts aus der Repo.
 
 ## So geht es
-1. Zitate **unverändert** sammeln, höchstens 25 Wörter, mit Adresse. Tippfehler bleiben.
+1. Zitate **unverändert** sammeln, höchstens 25 Wörter, mit Adresse. Tippfehler bleiben. Lies immer den ganzen Beitrag: Der Ausschnitt muss dasselbe sagen wie das Ganze. Hat die Person ihr Problem längst gelöst oder meint sie es anders, taugt das Zitat nicht als Beleg, sondern gehört als Gegenbeleg in die `begruendung`.
 2. Jedes einsortieren: Problem, Ärger mit einer Alternative, Auslöser, Wunsch, Lob, Einwand.
 3. Ähnliche bündeln. Der Titel ist ein Satz, den die Leute sagen würden, kein Schlagwort.
 4. Je Bündel eine **Situation** schreiben: Ort, Zeit, Gegenstand, was gerade schiefgeht. Kannst du sie nicht filmen, ist sie noch zu allgemein.
